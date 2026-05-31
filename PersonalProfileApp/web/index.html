@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Your Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h2><i class="fa-solid fa-user-plus"></i> Personal Profile Registration</h2>
+        <form action="ProfileServlet" method="POST">
+            
+            <div class="form-group">
+                <label for="name"><i class="fa-solid fa-signature"></i> Full Name</label>
+                <input type="text" id="name" name="name" required placeholder="Mohd Faiz">
+            </div>
+
+            <div class="form-group">
+                <label for="studentId"><i class="fa-solid fa-id-card"></i> Student ID</label>
+                <input type="text" id="studentId" name="studentId" required placeholder="2024123456">
+            </div>
+
+            <div class="form-group">
+                <label for="program"><i class="fa-solid fa-graduation-cap"></i> Program / Course</label>
+                <input type="text" id="program" name="program" required placeholder="BSc in Computer Science">
+            </div>
+
+            <div class="form-group">
+                <label for="email"><i class="fa-solid fa-envelope"></i> Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="mohdfaizfarhan@hotmail.com">
+            </div>
+
+            <div class="form-group">
+                <label for="hobbies"><i class="fa-solid fa-heart"></i> Hobbies</label>
+                <input type="text" id="hobbies" name="hobbies" required placeholder="Coding, Reading, Gaming">
+            </div>
+
+            <div class="form-group">
+                <label for="intro"><i class="fa-solid fa-comment-dots"></i> Short Self-Introduction</label>
+                <textarea id="intro" name="intro" rows="4" required placeholder="Tell us a little about yourself..."></textarea>
+            </div>
+
+            <button type="submit" class="btn"><i class="fa-solid fa-paper-plane"></i> Generate Profile</button>
+        </form>
+    </div>
+</body>
+</html>
